@@ -10,7 +10,7 @@ The manifesto calls the pipeline from knowledge to verified code a Knowledge Com
 
 It does not. Agent CLIs already are that compiler. They read repositories, run tools, write files, and iterate against tests. What was missing was not capability but a defined loop: what to change first, what to compute rather than guess, what must never be edited to make a build pass.
 
-That loop is what these eight skills encode. There is no binary to install and no service to depend on, which is also the honest test of the methodology's central claim: if this only worked inside one vendor's platform, it would not be the stack-independent approach the manifesto argues for.
+That loop is what these skills encode. There is no binary to install and no service to depend on, which is also the honest test of the methodology's central claim: if this only worked inside one vendor's platform, it would not be the stack-independent approach the manifesto argues for.
 
 ## The eleven skills
 
